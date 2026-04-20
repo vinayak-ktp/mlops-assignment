@@ -1,0 +1,10 @@
+dvc
+pandas
+numpy
+
+scikit-learn
+mlflow
+
+fastapi
+uvicorn
+requests

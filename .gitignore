@@ -1,0 +1,6 @@
+*venv
+*.un~
+__pycache__
+
+*.db
+mlruns/
