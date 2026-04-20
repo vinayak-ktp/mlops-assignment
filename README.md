@@ -36,6 +36,10 @@ Ensure you have the following installed:
 
 ## Installation
 1. Clone the repository and navigate to the project root.
+   ```bash
+   git clone https://github.com/vinayak-ktp/mlops-assignment.git mlops-fraud-project
+   cd mlops-fraud-project
+   ```
 2. Create and activate a Python virtual environment:
    ```bash
    python -m venv venv
@@ -43,7 +47,7 @@ Ensure you have the following installed:
    ```
 3. Install the required dependencies:
    ```bash
-   pip install dvc pandas numpy scikit-learn mlflow fastapi uvicorn requests
+   pip install -r requirements.txt
    ```
 
 ---
